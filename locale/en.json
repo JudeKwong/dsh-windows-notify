@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Windows notifications",
+    "description": "Shows a Windows toast when a turn finishes, when the agent needs your answer or confirmation, and when it fails, so you can leave the window in the background. Toasts appear under the DeepSeek Harness name, stay in the Action Center, and open that conversation when clicked; the click is received through a dsh-notify protocol registered for this Windows user. Each kind, the reply excerpt, and a five-second minimum turn length are configurable."
+  }
+}

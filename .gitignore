@@ -1,0 +1,11 @@
+# 发布产物与临时构建目录按版本管理，不进入源码仓库
+releases/
+_temp/
+build/
+dist/
+
+# 依赖与系统残留
+node_modules/
+Thumbs.db
+.DS_Store
+*.log

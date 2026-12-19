@@ -1,0 +1,28 @@
+# Windows notification bundle: one Host row and no client half.
+#
+# Every value below is the default this plugin ships with, spelled out so the
+# row can be tuned in place. The plugin imports no @deepseek-ai package, so the
+# bundle declares no dependency and resolves nothing from the DSH installation.
+
+- insert:
+    - id: dsh-windows-notify
+      name: '@local/dsh-windows-notify'
+      config:
+        enabled: true
+        language: auto
+        sound: true
+        includeExcerpt: true
+        onTurnComplete: true
+        onQuestion: true
+        onApproval: true
+        onError: true
+        onBlocked: true
+        ignoreSubagents: true
+        # A turn shorter than five seconds is answered while the window is
+        # still in front of you; set 0 to be told about every turn.
+        minTurnMs: 5000
+        maxChars: 180
+        appId: com.deepseek.dsh
+        # Clicking a toast registers the `dsh-notify:` protocol for this user
+        # and opens that conversation. Set false for notifications only.
+        clickToOpen: true

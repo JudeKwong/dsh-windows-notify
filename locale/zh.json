@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Windows 通知",
+    "description": "任务完成、AI 需要你回答或确认、出错时弹出一条 Windows 通知，以 DeepSeek Harness 的名义出现并留在操作中心，这样可以把窗口放到后台。点一下通知就会打开对应的对话，为此会为当前 Windows 用户注册 dsh-notify 协议来接收点击；通知经 PowerShell 投递，约 1 秒出现，各类通知、摘要和 5 秒的最小回合时长都能在配置里调。"
+  }
+}

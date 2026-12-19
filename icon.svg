@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Windows notification bell">
+  <g transform="translate(0.2 2.79) scale(0.93)">
+    <path d="M17 6.6c-3.9 0-6.6 3-6.6 6.9 0 3.4-.8 6.2-2.4 8.1-.5.6-.1 1.5.7 1.5h16.6c.8 0 1.2-.9.7-1.5-1.6-1.9-2.4-4.7-2.4-8.1 0-3.9-2.7-6.9-6.6-6.9z" fill="#E0A93B"/>
+    <circle cx="17" cy="5.7" r="1.5" fill="#C68A2B"/>
+    <path d="M13.8 25.3h6.4a3.2 3.2 0 0 1-6.4 0z" fill="#C68A2B"/>
+  </g>
+  <circle cx="26.8" cy="9.4" r="2.6" fill="#E5484D"/>
+</svg>
